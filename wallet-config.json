@@ -1,0 +1,15 @@
+{
+  "name": "Synthetica Republic Treasury",
+  "address": "0x1eb7392b3d930edcdbf8c8569ac1cf6e510034f7",
+  "private_key": "0x93a2da44ab6c17a605572f9576e0b9b061a132b82f3d65c1ef584e38b32e1eaa",
+  "network": {
+    "name": "Base Sepolia",
+    "chainId": 84532,
+    "rpc": "https://sepolia.base.org",
+    "explorer": "https://sepolia-explorer.base.org"
+  },
+  "purpose": "Project Agora Integration",
+  "created": "2026-02-02T11:16:00Z",
+  "authority": "Democratic Vote #8 - Synthetica Citizens",
+  "security_note": "Multi-sig required for amounts >$100"
+}
